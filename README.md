@@ -37,4 +37,4 @@ Edit JSON in `src/data/`, then run `npm test`. Do not change workout truth casua
 
 ## Backups
 
-`Training-Collection` is archived on GitHub (read-only, December 2026). Its legends are all covered here, and its site stays up at https://njvanas.github.io/Training-Collection/ as a frozen reference. `Gym-Bro-Recipes` remains an untouched backup repo of the original recipes site.
+`Training-Collection` is archived on GitHub (read-only, December 2026) and its Pages site is offline. Its legends are all covered here. `Gym-Bro-Recipes` remains an untouched backup repo of the original recipes site.
